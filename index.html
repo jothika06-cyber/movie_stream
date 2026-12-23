@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CineWave - Movie Streaming</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="02_cs.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">CINEWAVE</a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#movies">Movies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#genres">Genres</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <form class="d-flex nav-search" role="search">
+          <i class="bi bi-search"></i>
+          <input class="form-control" id="movieSearch" type="search" placeholder="Search movies" aria-label="Search movies">
+        </form>
+        <button class="btn profile-btn ms-lg-3" type="button" aria-label="Open profile">
+          <i class="bi bi-person-circle"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <h1>THE LAST<br><span>FRONTIER</span></h1>
+      <p>
+        When Earth goes silent, one crew must cross the stars to find the
+        signal that could save humanity. Discover your next favorite movie
+        on CineWave.
+      </p>
+      <p>
+        <span class="rating">★ ★ ★ ★ ★</span>
+        &nbsp; 8.9/10 &nbsp; | &nbsp; Sci-Fi &nbsp; | &nbsp; 2025
+      </p>
+      <button class="btn btn-red btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#trailerModal">
+        <i class="bi bi-play-fill"></i> Watch Now
+      </button>
+      <a href="#movies" class="btn btn-outline-light btn-lg ms-2">
+        Explore Movies
+      </a>
+    </div>
+  </section>
+
+  <!-- Movies section -->
+  <section class="container py-5" id="movies">
+    <div class="d-flex align-items-end justify-content-between mb-4">
+      <div>
+        <p class="eyebrow mb-1">NOW STREAMING</p>
+        <h2 class="section-title mb-0">Trending Movies</h2>
+      </div>
+      <a href="#featured" class="text-link d-none d-sm-inline">View all <i class="bi bi-arrow-right"></i></a>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-6 col-md-4 col-lg-3 movie-item" data-title="Beyond Earth" data-genre="Sci-Fi">
+        <div class="card movie-card">
+          <div class="poster-wrap">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Beyond Earth">
+            <button class="poster-play" type="button" aria-label="Play Beyond Earth" data-bs-toggle="modal" data-bs-target="#trailerModal"><i class="bi bi-play-fill"></i></button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Beyond Earth</h5>
+            <p class="card-text">Sci-Fi · 2025</p>
+            <span class="rating"><i class="bi bi-star-fill"></i> 9.1</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 movie-item" data-title="The Wild" data-genre="Adventure">
+        <div class="card movie-card">
+          <div class="poster-wrap">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="The Wild">
+            <button class="poster-play" type="button" aria-label="Play The Wild" data-bs-toggle="modal" data-bs-target="#trailerModal"><i class="bi bi-play-fill"></i></button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">The Wild</h5>
+            <p class="card-text">Adventure · 2024</p>
+            <span class="rating"><i class="bi bi-star-fill"></i> 8.4</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 movie-item" data-title="Dark Matter" data-genre="Thriller">
+        <div class="card movie-card">
+          <div class="poster-wrap">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Dark Matter">
+            <button class="poster-play" type="button" aria-label="Play Dark Matter" data-bs-toggle="modal" data-bs-target="#trailerModal"><i class="bi bi-play-fill"></i></button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Dark Matter</h5>
+            <p class="card-text">Thriller · 2025</p>
+            <span class="rating"><i class="bi bi-star-fill"></i> 8.7</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 movie-item" data-title="Golden Hour" data-genre="Drama">
+        <div class="card movie-card">
+          <div class="poster-wrap">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Golden Hour">
+            <button class="poster-play" type="button" aria-label="Play Golden Hour" data-bs-toggle="modal" data-bs-target="#trailerModal"><i class="bi bi-play-fill"></i></button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Golden Hour</h5>
+            <p class="card-text">Drama · 2024</p>
+            <span class="rating"><i class="bi bi-star-fill"></i> 8.2</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 movie-item" data-title="Neon City" data-genre="Action">
+        <div class="card movie-card">
+          <div class="poster-wrap">
+            <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Neon City">
+            <button class="poster-play" type="button" aria-label="Play Neon City" data-bs-toggle="modal" data-bs-target="#trailerModal"><i class="bi bi-play-fill"></i></button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Neon City</h5>
+            <p class="card-text">Action · 2025</p>
+            <span class="rating"><i class="bi bi-star-fill"></i> 8.8</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 movie-item" data-title="Silent Ocean" data-genre="Drama">
+        <div class="card movie-card">
+          <div class="poster-wrap">
+            <img src="https://images.unsplash.com/photo-1498623116890-37e912163d5d?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Silent Ocean">
+            <button class="poster-play" type="button" aria-label="Play Silent Ocean" data-bs-toggle="modal" data-bs-target="#trailerModal"><i class="bi bi-play-fill"></i></button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Silent Ocean</h5>
+            <p class="card-text">Drama · 2024</p>
+            <span class="rating"><i class="bi bi-star-fill"></i> 8.5</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 movie-item" data-title="Crimson Sky" data-genre="Adventure">
+        <div class="card movie-card">
+          <div class="poster-wrap">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Crimson Sky">
+            <button class="poster-play" type="button" aria-label="Play Crimson Sky" data-bs-toggle="modal" data-bs-target="#trailerModal"><i class="bi bi-play-fill"></i></button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Crimson Sky</h5>
+            <p class="card-text">Adventure · 2025</p>
+            <span class="rating"><i class="bi bi-star-fill"></i> 8.1</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 movie-item" data-title="The Last Room" data-genre="Thriller">
+        <div class="card movie-card">
+          <div class="poster-wrap">
+            <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="The Last Room">
+            <button class="poster-play" type="button" aria-label="Play The Last Room" data-bs-toggle="modal" data-bs-target="#trailerModal"><i class="bi bi-play-fill"></i></button>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">The Last Room</h5>
+            <p class="card-text">Thriller · 2025</p>
+            <span class="rating"><i class="bi bi-star-fill"></i> 9.0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Genres section -->
+  <section class="container py-5" id="genres">
+    <p class="eyebrow mb-1">EXPLORE</p>
+    <h2 class="section-title">Browse Genres</h2>
+
+    <div class="row g-3">
+      <div class="col-6 col-md-3"><button class="genre genre-action" type="button" data-filter="Action"><i class="bi bi-lightning-charge"></i><span>Action</span></button></div>
+      <div class="col-6 col-md-3"><button class="genre genre-drama" type="button" data-filter="Drama"><i class="bi bi-mask"></i><span>Drama</span></button></div>
+      <div class="col-6 col-md-3"><button class="genre genre-scifi" type="button" data-filter="Sci-Fi"><i class="bi bi-stars"></i><span>Sci-Fi</span></button></div>
+      <div class="col-6 col-md-3"><button class="genre genre-thriller" type="button" data-filter="Thriller"><i class="bi bi-exclamation-diamond"></i><span>Thriller</span></button></div>
+    </div>
+  </section>
+
+  <!-- Featured banner -->
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="featured-card">
+        <div>
+          <p class="eyebrow mb-2">CINEWAVE ORIGINAL</p>
+          <h2>Watch without limits.</h2>
+          <p>Stream award-winning films and exclusive releases in stunning quality.</p>
+        </div>
+        <button class="btn btn-red btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#trailerModal">
+          Start watching
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4" id="contact">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-4">
+          <h4 class="text-white mb-1">CINEWAVE</h4>
+          <p class="mb-0">Stories that stay with you.</p>
+        </div>
+        <div class="col-md-4 text-md-center">
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#movies" class="footer-link">Movies</a>
+          <a href="#genres" class="footer-link">Genres</a>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <p class="mb-0">© 2025 CineWave. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Trailer modal -->
+  <div class="modal fade" id="trailerModal" tabindex="-1" aria-labelledby="trailerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content trailer-modal">
+        <div class="modal-header">
+          <h5 class="modal-title" id="trailerModalLabel">The Last Frontier</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/zSWdZVtXT7E" title="CineWave trailer" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const searchInput = document.getElementById("movieSearch");
+    const movieItems = document.querySelectorAll(".movie-item");
+    const genreButtons = document.querySelectorAll("[data-filter]");
+
+    function filterMovies(query, genre = "") {
+      const normalizedQuery = query.trim().toLowerCase();
+      movieItems.forEach((item) => {
+        const title = item.dataset.title.toLowerCase();
+        const itemGenre = item.dataset.genre;
+        const matchesSearch = title.includes(normalizedQuery) || itemGenre.toLowerCase().includes(normalizedQuery);
+        const matchesGenre = !genre || itemGenre === genre;
+        item.classList.toggle("d-none", !(matchesSearch && matchesGenre));
+      });
+    }
+
+    searchInput.addEventListener("input", () => filterMovies(searchInput.value));
+
+    genreButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const genre = button.dataset.filter;
+        genreButtons.forEach((item) => item.classList.remove("active"));
+        button.classList.add("active");
+        searchInput.value = "";
+        filterMovies("", genre);
+        document.getElementById("movies").scrollIntoView({ behavior: "smooth" });
+      });
+    });
+
+    document.querySelector(".nav-search").addEventListener("submit", (event) => {
+      event.preventDefault();
+    });
+  </script>
+</body>
+</html>
